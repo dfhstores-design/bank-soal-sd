@@ -4,6 +4,29 @@
 Mengubah semua modul-*.md di kelas-4/<mapel>/ menjadi satu file JSON per mapel
 di json/kelas-4/<mapel>.json. Hanya memakai standard library.
 
+Format soal yang didukung (dua tipe):
+
+  * Pilihan ganda (PG) — default; tidak perlu penanda tipe eksplisit.
+    Wajib punya baris pilihan `A. ...` s.d. `D. ...` dan
+    `**Jawaban benar:** <huruf A-D>`, plus `**Pertanyaan:**`,
+    `**Pembahasan:**`, `**Rujukan:**`.
+  * Isian — tidak ada baris pilihan A-D. Wajib `**Jawaban benar:** <teks>`
+    (teks bebas, tidak boleh kosong) plus field wajib lainnya.
+    Opsional `**Jawaban alternatif:** a; b; c` (pemisah titik koma;
+    tiap varian harus non-kosong). Boleh tidak muncul (artinya: tanpa
+    varian alternatif).
+
+Output JSON menambahkan field `tipe` ("pg" / "isian") dan
+`jawaban_alternatif` (list, boleh []). Untuk soal PG, `pilihan` tetap
+array 4 string dan `jawaban_benar` tetap huruf A-D. Untuk soal isian,
+tidak ada key `pilihan`; `jawaban_benar` berisi teks jawaban apa adanya.
+
+Metadata `<!-- Metadata soal: {...} -->` tetap diizinkan di kedua tipe
+dengan field yang sama (sumber, status, pembuat, tanggal, rujukan).
+
+Batasan yang diketahui: soal isian yang jawaban benarnya kebetulan berupa
+satu huruf A/B/C/D akan dianggap PG (jarang terjadi; diterima untuk pilot).
+
 Jalankan dari mana saja; path di-resolve relatif terhadap root repo
 (parent dari folder scripts/).
 """
@@ -53,6 +76,9 @@ RE_SOAL = re.compile(r"^###\s+Soal\s+(\d+)\s*$", re.MULTILINE)
 # Field soal (baris pertama). Nilai bisa lanjut di baris berikutnya.
 RE_FIELD_PERTANYAAN = re.compile(r"^\*\*Pertanyaan:\*\*\s*(.*)$", re.MULTILINE)
 RE_FIELD_JAWABAN = re.compile(r"^\*\*Jawaban benar:\*\*\s*(.*)$", re.MULTILINE)
+RE_FIELD_JAWABAN_ALT = re.compile(
+    r"^\*\*Jawaban alternatif:\*\*\s*(.*)$", re.MULTILINE
+)
 RE_FIELD_PEMBAHASAN = re.compile(r"^\*\*Pembahasan:\*\*\s*(.*)$", re.MULTILINE)
 RE_FIELD_RUJUKAN = re.compile(r"^\*\*Rujukan:\*\*\s*(.*)$", re.MULTILINE)
 
@@ -109,7 +135,9 @@ def parse_soal_block(block, fpath, soal_no):
     block: teks mentah blok, sudah dipotong sampai sebelum "### Soal" berikutnya.
     fpath, soal_no: dipakai untuk pesan error.
 
-    Return dict dengan field mentah (tanpa metadata mapel/bab).
+    Return dict dengan field mentah (tanpa metadata mapel/bab). Dict selalu
+    memiliki "tipe" ("pg" atau "isian"). Soal PG punya "pilihan"; soal isian
+    tidak punya "pilihan" tapi punya "jawaban_alternatif" (bisa []).
     """
     pertanyaan = None
     jawaban = None
@@ -119,6 +147,7 @@ def parse_soal_block(block, fpath, soal_no):
 
     patterns = [
         RE_FIELD_JAWABAN,
+        RE_FIELD_JAWABAN_ALT,
         RE_FIELD_PEMBAHASAN,
         RE_FIELD_RUJUKAN,
         RE_FIELD_PERTANYAAN,
@@ -128,6 +157,7 @@ def parse_soal_block(block, fpath, soal_no):
     fields = {
         "pertanyaan": RE_FIELD_PERTANYAAN,
         "jawaban": RE_FIELD_JAWABAN,
+        "alternatif": RE_FIELD_JAWABAN_ALT,
         "pembahasan": RE_FIELD_PEMBAHASAN,
         "rujukan": RE_FIELD_RUJUKAN,
     }
@@ -136,6 +166,9 @@ def parse_soal_block(block, fpath, soal_no):
     for name, pat in fields.items():
         m = pat.search(block)
         if not m:
+            if name == "alternatif":
+                # Baris opsional: tidak wajib ada.
+                continue
             die(
                 f"{fpath}: soal {soal_no} tidak punya field '{name}' "
                 f"(penanda '{pat.pattern.split(chr(92))[0]}...')"
@@ -149,6 +182,24 @@ def parse_soal_block(block, fpath, soal_no):
         if not full:
             die(f"{fpath}: soal {soal_no} field '{name}' kosong")
         values[name] = full
+
+    # Tentukan tipe soal.
+    #   * Punya baris pilihan A-D -> PG (aturan lama).
+    #   * Tanpa baris pilihan -> isian.
+    #   * Tanpa baris pilihan tapi `Jawaban benar` berupa huruf A-D tunggal:
+    #     tetap PG (kompatibel dengan modul lama yang mungkin lupa pilihan,
+    #     sehingga tetap divalidasi sebagai PG dan gagal dengan pesan
+    #     pilihan yang jelas).
+    jawaban_raw_upper = values["jawaban"].strip().upper()
+    has_pilihan_baris = any(
+        RE_PILIHAN.match(line) for line in block.split("\n")
+    )
+    if has_pilihan_baris:
+        tipe = "pg"
+    elif jawaban_raw_upper in HURUF:
+        tipe = "pg"
+    else:
+        tipe = "isian"
 
     # Ambil pilihan A-D: baris yang dimulai "A. ", dst.
     cur = None
@@ -168,8 +219,6 @@ def parse_soal_block(block, fpath, soal_no):
             else:
                 # Bukan pilihan baru, bukan field -> abaikan.
                 pass
-
-    jawaban = values["jawaban"].strip().upper()
 
     # Metadata per soal opsional; tanpa metadata, default generator tetap berlaku.
     metadata_matches = RE_METADATA.findall(block)
@@ -193,24 +242,57 @@ def parse_soal_block(block, fpath, soal_no):
             if not isinstance(value, str) or not value.strip():
                 die(f"{fpath}: metadata soal {soal_no} field '{key}' harus berupa teks non-kosong")
 
-    # Validasi jawaban.
-    if jawaban not in HURUF:
-        die(f"{fpath}: soal {soal_no} jawaban benar '{jawaban}' bukan A-D")
+    # Validasi + rakit output sesuai tipe.
+    if tipe == "pg":
+        jawaban = jawaban_raw_upper
+        if jawaban not in HURUF:
+            die(f"{fpath}: soal {soal_no} jawaban benar '{jawaban}' bukan A-D")
+        if len(pilihan) != 4 or set(pilihan.keys()) != set(HURUF):
+            die(
+                f"{fpath}: soal {soal_no} harus punya tepat 4 pilihan (A-D), "
+                f"ditemukan {sorted(pilihan.keys())}"
+            )
+        for h in HURUF:
+            if not pilihan[h]:
+                die(f"{fpath}: soal {soal_no} pilihan {h} kosong")
+        return {
+            "tipe": "pg",
+            "pertanyaan": values["pertanyaan"],
+            "pilihan": [pilihan[h] for h in HURUF],
+            "jawaban_benar": jawaban,
+            "jawaban_alternatif": [],
+            "pembahasan": values["pembahasan"],
+            "rujukan": values["rujukan"],
+            "metadata": metadata,
+        }
 
-    # Validasi pilihan.
-    if len(pilihan) != 4 or set(pilihan.keys()) != set(HURUF):
-        die(
-            f"{fpath}: soal {soal_no} harus punya tepat 4 pilihan (A-D), "
-            f"ditemukan {sorted(pilihan.keys())}"
-        )
-    for h in HURUF:
-        if not pilihan[h]:
-            die(f"{fpath}: soal {soal_no} pilihan {h} kosong")
-
+    # tipe == "isian"
+    # Di cabang isian, has_pilihan_baris dijamin False (lihat penentuan tipe
+    # di atas), jadi tidak ada lagi pengecekan pilihan A-D di sini.
+    jawaban_isian = values["jawaban"].strip()
+    if not jawaban_isian:
+        die(f"{fpath}: soal {soal_no} jawaban benar isian kosong")
+    varian = []
+    if "alternatif" in values:
+        raw_alt = values["alternatif"]
+        parts = [p.strip() for p in raw_alt.split(";")]
+        if parts and parts[-1] == "":
+            die(
+                f"{fpath}: soal {soal_no} `Jawaban alternatif` punya varian "
+                f"kosong (trailing ';' atau ';;')"
+            )
+        for p in parts:
+            if not p:
+                die(
+                    f"{fpath}: soal {soal_no} `Jawaban alternatif` punya "
+                    f"varian kosong"
+                )
+            varian.append(p)
     return {
+        "tipe": "isian",
         "pertanyaan": values["pertanyaan"],
-        "pilihan": [pilihan[h] for h in HURUF],
-        "jawaban_benar": jawaban,
+        "jawaban_benar": jawaban_isian,
+        "jawaban_alternatif": varian,
         "pembahasan": values["pembahasan"],
         "rujukan": values["rujukan"],
         "metadata": metadata,
@@ -311,8 +393,14 @@ def main():
                 die(f"{path}: tidak menemukan header modul '# Modul ... — Bab ...'")
             for s in soal_list:
                 item = {
+                    "tipe": s["tipe"],
                     "pertanyaan": s["pertanyaan"],
-                    "pilihan": s["pilihan"],
+                }
+                if s["tipe"] == "pg":
+                    item["pilihan"] = s["pilihan"]
+                item["jawaban_benar"] = s["jawaban_benar"]
+                item["jawaban_alternatif"] = s["jawaban_alternatif"]
+                item.update({
                     "jawaban_benar": s["jawaban_benar"],
                     "pembahasan": s["pembahasan"],
                     "rujukan": s["rujukan"],
@@ -324,7 +412,7 @@ def main():
                     "status": "draf",
                     "pembuat": "Kurasi internal",
                     "tanggal": TANGGAL,
-                }
+                })
                 item.update(s["metadata"])
                 semua_soal.append(item)
 
