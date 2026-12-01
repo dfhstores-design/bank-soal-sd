@@ -40,7 +40,7 @@ from pathlib import Path
 
 # Jumlah soal yang WAJIB cocok per mapel. Kalau meleset sedikit saja, build gagal.
 EXPECTED_COUNTS = {
-    "mtk": 135,
+    "mtk": 155,
     "tik": 155,
     "pjok": 85,
     "seni": 105,

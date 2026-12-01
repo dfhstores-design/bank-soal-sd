@@ -228,7 +228,7 @@ def test_6_full_build():
         return
     out = proc.stdout
     expected_mapel = {
-        "mtk": 135, "tik": 155, "pjok": 85, "seni": 105, "inggris": 75,
+        "mtk": 155, "tik": 155, "pjok": 85, "seni": 105, "inggris": 75,
         "pai": 195, "bi": 80, "pp": 70, "ipas": 155,
     }
     for m, want in expected_mapel.items():
