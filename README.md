@@ -85,7 +85,29 @@ Soal dikurasi dari buku Erlangga Kelas 4 (mengacu daftar isi buku) dan dibuat de
 1. Tulis modul Markdown mengikuti format berikut:
    - Header: `# Modul <MAPEL> — Bab N: <judul>`
    - Sub-bab: `## Sub-bab X: ...`
-   - Soal: blok `### Soal N` berisi field `Pertanyaan`, pilihan `A-D`, `Jawaban benar`, `Pembahasan`, dan `Rujukan`.
+   - Soal: blok `### Soal N`. Ada dua tipe soal yang didukung:
+
+     **a. Pilihan ganda (PG, default)** — isi field `Pertanyaan`,
+     baris pilihan `A. ...` s.d. `D. ...`, `Jawaban benar` berupa salah
+     satu huruf `A`–`D`, `Pembahasan`, dan `Rujukan`.
+
+     **b. Isian** — isi field `Pertanyaan`, `Jawaban benar` berupa teks
+     jawaban apa adanya (misal `15` atau `0,5`), `Pembahasan`, dan
+     `Rujukan`. **Tidak** ada baris pilihan `A.`–`D.`. Opsional: baris
+     `Jawaban alternatif` untuk varian jawaban yang juga diterima,
+     dipisahkan titik koma, misal `Jawaban alternatif: lima belas`.
+     Setiap varian harus teks non-kosong (jangan ada `;;` atau `;`
+     menggantung).
+
+   - Metadata opsional per soal (kedua tipe): komentar HTML
+     `<!-- Metadata soal: {"status":"lolos"} -->` dengan field yang
+     diizinkan: `sumber`, `status`, `pembuat`, `tanggal`, `rujukan`.
+
+   - Di JSON hasil build, soal PG punya field `tipe: "pg"`, `pilihan`
+     (array 4 string), `jawaban_benar` (huruf), dan
+     `jawaban_alternatif: []`. Soal isian punya `tipe: "isian"`,
+     tanpa `pilihan`, `jawaban_benar` berupa teks jawaban, dan
+     `jawaban_alternatif` berisi daftar varian (boleh `[]`).
 
 2. Kirim file ke folder `singgah/` pada mapel yang sesuai, misalnya `kelas-4/mtk/singgah/`. Kiriman belum masuk bank soal sampai lolos tinjauan.
 
