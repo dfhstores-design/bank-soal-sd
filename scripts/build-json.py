@@ -40,15 +40,15 @@ from pathlib import Path
 
 # Jumlah soal yang WAJIB cocok per mapel. Kalau meleset sedikit saja, build gagal.
 EXPECTED_COUNTS = {
-    "mtk": 155,
-    "tik": 155,
-    "pjok": 85,
-    "seni": 105,
-    "inggris": 75,
-    "pai": 195,
-    "bi": 80,
-    "pp": 70,
-    "ipas": 155,
+    "mtk": 395,
+    "tik": 465,
+    "pjok": 255,
+    "seni": 315,
+    "inggris": 225,
+    "pai": 575,
+    "bi": 240,
+    "pp": 210,
+    "ipas": 465,
 }
 
 MAPEL_ORDER = ["mtk", "tik", "pjok", "seni", "inggris", "pai", "bi", "pp", "ipas"]
