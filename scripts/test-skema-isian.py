@@ -228,8 +228,8 @@ def test_6_full_build():
         return
     out = proc.stdout
     expected_mapel = {
-        "mtk": 155, "tik": 155, "pjok": 85, "seni": 105, "inggris": 75,
-        "pai": 195, "bi": 80, "pp": 70, "ipas": 155,
+        "mtk": 395, "tik": 465, "pjok": 255, "seni": 315, "inggris": 225,
+        "pai": 575, "bi": 240, "pp": 210, "ipas": 465,
     }
     for m, want in expected_mapel.items():
         pat = f"  {m:8s}: {want:4d} soal"
