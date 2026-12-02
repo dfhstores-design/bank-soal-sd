@@ -11,7 +11,7 @@
 
 ### Soal 1
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 2.345 + 3.421?
 
@@ -25,7 +25,7 @@
 
 ### Soal 2
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 4.587 + 2.368?
 
@@ -39,7 +39,7 @@
 
 ### Soal 3
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Sebuah perpustakaan mempunyai 5.275 buku cerita dan 3.849 buku pelajaran. Berapa jumlah seluruh buku di perpustakaan itu?
 
@@ -57,7 +57,7 @@
 
 ### Soal 4
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 486 − 231?
 
@@ -69,7 +69,7 @@
 
 ### Soal 5
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 743 − 128?
 
@@ -81,7 +81,7 @@
 
 ### Soal 6
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Ibu membeli 950 butir telur untuk dijual di warung. Sampai sore hari, 375 butir telur sudah terjual. Berapa butir telur yang tersisa?
 
@@ -97,7 +97,7 @@
 
 ### Soal 7
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 47 × 6?
 
@@ -109,7 +109,7 @@
 
 ### Soal 8
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 128 × 4?
 
@@ -121,7 +121,7 @@
 
 ### Soal 9
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Ayah membeli 3 karung beras. Setiap karung berisi 250 kg beras. Berapa kg beras yang dibeli Ayah seluruhnya?
 
@@ -137,7 +137,7 @@
 
 ### Soal 10
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 63 : 7?
 
@@ -149,7 +149,7 @@
 
 ### Soal 11
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Ibu membuat 60 kue. Kue-kue itu dimasukkan ke dalam 6 kotak dengan jumlah sama banyak. Berapa kue dalam setiap kotak?
 
@@ -161,7 +161,7 @@
 
 ### Soal 12
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Pak Guru membagikan 56 pensil kepada 7 anak sama banyak. Berapa pensil yang diterima setiap anak?
 
@@ -177,7 +177,7 @@
 
 ### Soal 13
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Urutan bilangan 3.815, 3.851, 3.581, 3.518 dari yang terkecil ke yang terbesar adalah ....
 
@@ -191,7 +191,7 @@
 
 ### Soal 14
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Urutan bilangan 9.876, 987, 9.786, 8.769 dari yang terbesar ke yang terkecil adalah ....
 
@@ -209,7 +209,7 @@
 
 ### Soal 15
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Susunlah bilangan dari 5 ribuan + 2 ratusan + 7 puluhan + 3 satuan. Bilangan berapakah yang terbentuk?
 
@@ -223,7 +223,7 @@
 
 ### Soal 16
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapakah hasil dari 4.000 + 900 + 50 + 7?
 
@@ -241,7 +241,7 @@
 
 ### Soal 17
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Berapa nilai angka 6 pada bilangan 6.735?
 
@@ -255,7 +255,7 @@
 
 ### Soal 18
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Bilangan yang terdiri dari 4 ribuan + 2 ratusan + 0 puluhan + 7 satuan adalah ....
 
@@ -273,7 +273,7 @@
 
 ### Soal 19
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Lampu merah berkedip setiap 4 detik dan lampu biru berkedip setiap 6 detik. Keduanya berkedip bersama pada detik ke-0. Pada detik ke berapa keduanya berkedip bersama lagi untuk pertama kalinya?
 
@@ -285,7 +285,7 @@
 
 ### Soal 20
 
-<!-- Metadata soal: {"status":"draf"} -->
+<!-- Metadata soal: {"status":"lolos"} -->
 
 **Pertanyaan:** Ibu mempunyai 30 kue. Kue akan dimasukkan ke dalam beberapa kotak dengan jumlah sama banyak dan tidak ada sisa. Berapa jumlah kotak terbanyak yang mungkin sehingga setiap kotak tetap berisi lebih dari 1 kue?
 
