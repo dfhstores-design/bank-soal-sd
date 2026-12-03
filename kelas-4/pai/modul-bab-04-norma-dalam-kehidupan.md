@@ -167,7 +167,7 @@ D. Norma agama, karena berbohong langsung dihukum Tuhan di dunia
 ---
 
 ### Soal 10
-<!-- Metadata soal: {"rujukan":"PAI Kelas 4, Bab 4, Sub-bab B\n## Sub-bab C: Manfaat Norma dalam Kehidupan","status":"lolos"} -->
+<!-- Metadata soal: {"rujukan":"PAI Kelas 4, Bab 4, Sub-bab B","status":"lolos"} -->
 **Pertanyaan:** Raka bertemu gurunya di pagi hari. Ia tersenyum dan mengucapkan, "Selamat pagi, Bu." Perbuatan Raka termasuk norma yang mana?
 
 A. Norma hukum, karena ada aturannya di undang-undang

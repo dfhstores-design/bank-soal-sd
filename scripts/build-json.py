@@ -70,6 +70,10 @@ RE_MODUL_BAB = re.compile(r"^#\s+Modul\s+.*?—\s*(Bab\s+[^:\n]+:\s*[^\(\n]+?)\s
 # Header sub-bab: "## Sub-bab A: ..." atau "## Unit 1: ..."
 RE_SUB_BAB = re.compile(r"^##\s+(.+?)\s*$", re.MULTILINE)
 
+# Header sub-bab level-3 (dipakai di bagian "Soal Tambahan — Variasi"):
+# "### Sub-bab B: ..." — juga harus menghentikan koleksi field terakhir.
+RE_SUB_BAB_L3 = re.compile(r"^###\s+Sub-bab\b", re.MULTILINE)
+
 # Awal soal: "### Soal 1"
 RE_SOAL = re.compile(r"^###\s+Soal\s+(\d+)\s*$", re.MULTILINE)
 
@@ -175,7 +179,13 @@ def parse_soal_block(block, fpath, soal_no):
             )
         # Cari posisi baris setelah baris penanda field.
         start_line = block[: m.start()].count("\n") + 1
-        body, _ = _collect_until(block, start_line, patterns + [re.compile(r"^---\s*$"), RE_SOAL])
+        # Stop juga di header sub-bab ("## Sub-bab ..." / "### Sub-bab ...")
+        # dan di komentar metadata ("<!-- Metadata soal: ... -->"): rujukan
+        # adalah field terakhir tiap blok, jadi tanpa ini ia menelan header
+        # sub-bab berikutnya dan baris komentar metadata (bocoran rujukan —
+        # 230 baris di Sheet; 59 nilai hasil build pertama masih mengandung
+        # fragmen "<!-- Metadata ... -->").
+        body, _ = _collect_until(block, start_line, patterns + [re.compile(r"^---\s*$"), RE_SOAL, RE_SUB_BAB, RE_SUB_BAB_L3, re.compile(r"^\s*<!--")])
         # Nilai sudah termasuk isi di kanan penanda pada baris pertama.
         first = m.group(1).strip()
         full = (first + ("\n" + body if body else "")).strip() if body else first
