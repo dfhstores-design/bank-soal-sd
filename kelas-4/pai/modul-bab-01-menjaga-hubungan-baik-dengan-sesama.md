@@ -2,7 +2,7 @@
 
 - **Buku:** PAI Kelas 4, Bab 1 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 15 soal (3 sub-bab × 5 soal), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua soal dibaca dan jawabannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Aturan variasi kuat (Andri, 25 Nov 2026):** Sub-bab A 4/5, B 4/5, C 5/5 variasi kuat. Catatan: hanya terjemahan Bahasa Indonesia ayat/hadis yang dikutip (terverifikasi); teks Arab sengaja tidak dikutip supaya tidak ada risiko salah kutip.
 - **File sumber per sub-bab:** `pai/bab-01/sub-A.md`, `pai/bab-01/sub-B.md`, `pai/bab-01/sub-C.md`
