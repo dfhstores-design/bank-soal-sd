@@ -6,19 +6,19 @@ Bank soal untuk Kelas 1-6 SD yang dipakai aplikasi belajar (saat ini dipakai Nar
 
 Repo ini berisi soal-soal SD dalam bentuk file Markdown dan hasil build-nya berupa JSON.
 
-Saat ini yang tersedia baru **Kelas 4**, sebanyak **62 modul Markdown** dengan total **1.055 soal**: 1.050 berstatus **draf** dan 5 soal PAI Bab 4 berstatus **lolos** tinjauan. Rincian per mata pelajaran:
+Saat ini yang tersedia baru **Kelas 4**, sebanyak **124 file modul (62 bab — tiap bab satu file PG + satu file isian)** dengan total **3.145 soal**: 1.075 berstatus **lolos** (1.055 pilihan ganda + 20 isian pilot MTK Bab 1) dan 2.070 isian berstatus **draf**. Rincian per mata pelajaran:
 
 | Mata pelajaran | Jumlah soal | Modul |
 |---|---|---|
-| MTK | 135 | 6 |
-| TIK | 155 | 8 |
-| PJOK | 85 | 5 |
-| Seni | 105 | 8 |
-| Inggris | 75 | 8 |
-| PAI | 195 | 11 |
-| BI | 80 | 4 |
-| PP | 70 | 4 |
-| IPAS | 155 | 8 |
+| MTK | 395 | 6 |
+| TIK | 465 | 8 |
+| PJOK | 255 | 5 |
+| Seni | 315 | 8 |
+| Inggris | 225 | 8 |
+| PAI | 575 | 11 |
+| BI | 240 | 4 |
+| PP | 210 | 4 |
+| IPAS | 465 | 8 |
 
 Yang masih kosong:
 - **Kelas 1-3 dan Kelas 5-6** — belum diisi.
@@ -52,7 +52,7 @@ Soal dikurasi dari buku Erlangga Kelas 4 (mengacu daftar isi buku) dan dibuat de
      ```
      python3 scripts/build-json.py
      ```
-     Script ini memvalidasi jumlah soal per mapel secara ketat (harus persis 1.055 total). Jika tidak cocok, build gagal.
+     Script ini memvalidasi jumlah soal per mapel secara ketat (harus persis 3.145 total). Jika tidak cocok, build gagal.
 
 3. **Baca satu soal dari JSON.** Setiap soal punya 14 field. Contoh field penting:
 
@@ -78,7 +78,7 @@ Soal dikurasi dari buku Erlangga Kelas 4 (mengacu daftar isi buku) dan dibuat de
 
    Field yang perlu diperhatikan saat menampilkan soal: `pertanyaan`, `pilihan` (array 4 string, A-D), `jawaban_benar` (A/B/C/D), `pembahasan`, dan `status`.
 
-4. **Catatan penting:** 1.050 soal berstatus **draf**; lima soal PAI Bab 4 yang sudah lolos tinjauan berstatus **lolos**. Periksa field `status` sebelum memakai soal ke anak dan jangan menganggap soal draf sebagai soal final.
+4. **Catatan penting:** 2.070 soal isian berstatus **draf**; 1.075 soal berstatus **lolos** (1.055 pilihan ganda + 20 isian pilot MTK Bab 1). Periksa field `status` sebelum memakai soal ke anak dan jangan menganggap soal draf sebagai soal final.
 
 ## Cara menyumbang soal
 
@@ -144,9 +144,8 @@ Artinya, dalam bahasa sederhana:
 
 Yang belum dilakukan — README ini akan diperbarui mengikuti perkembangan bank soal:
 
-- **BI, IPAS, PP Kelas 4** — menunggu foto daftar isi buku dari Andri.
 - **Kelas 1-3 dan Kelas 5-6** — belum diisi; dikerjakan setelah Kelas 4 tuntas (D-032).
-- **Tinjauan guru** — 745 soal draf Kelas 4 masih menunggu ditinjau guru (D-014, batas 14 hari, D-028).
+- **Tinjauan guru** — 2.070 soal isian draf Kelas 4 masih menunggu ditinjau guru (D-014, batas 14 hari, D-028).
 - **Generator soal** — aplikasi form + Google Apps Script untuk guru/orang tua membuat soal sendiri (D-029), belum dibangun.
 - **Kiriman kontributor** — folder `singgah/` sudah siap menerima kiriman; proses tinjauannya berjalan mengikuti D-028.
 

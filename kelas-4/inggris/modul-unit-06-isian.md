@@ -2,7 +2,7 @@
 
 - **Buku:** Bahasa Inggris Kelas 4, Bab 6 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 10 soal isian (modul isian baru, gelombang 2, 2 Des 2026) — Sub-bab Unit 6: You Must Be on Time: 10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 
 ---
 

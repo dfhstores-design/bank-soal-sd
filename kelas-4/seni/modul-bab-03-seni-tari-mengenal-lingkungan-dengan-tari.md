@@ -2,7 +2,7 @@
 
 - **Buku:** Seni Kelas 4, Bab 3 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 15 soal (3 sub-bab × 5 soal), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua soal dibaca dan jawabannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Aturan variasi kuat (Andri, 25 Nov 2026):** ketiga sub-bab masing-masing 4/5 variasi kuat.
 - **File sumber per sub-bab:** `seni/bab-03/sub-A.md`, `seni/bab-03/sub-B.md`, `seni/bab-03/sub-C.md`

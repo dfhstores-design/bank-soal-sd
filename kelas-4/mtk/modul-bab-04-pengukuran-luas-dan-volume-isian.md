@@ -2,7 +2,7 @@
 
 **Buku:** Matematika Erlangga Kelas 4 (Erlangga Sprint)
 **Isi:** Soal isian Sub-bab A (Pengukuran Luas) dan Sub-bab B (Pengukuran Volume)
-**Status:** DRAF
+**Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 
 ---
 

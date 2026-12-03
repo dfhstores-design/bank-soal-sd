@@ -2,7 +2,7 @@
 
 - **Buku:** Bahasa Inggris Kelas 4, Bab 10-11 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 10 soal, masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua soal dibaca dan jawabannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Aturan variasi kuat (Andri, 25 Nov 2026):** Unit 10 dan Unit 11 masing-masing 4/5 variasi kuat; soal dalam Bahasa Inggris, pembahasan dalam Bahasa Indonesia.
 - **File sumber:** `inggris/unit-10.md`, `inggris/unit-11.md`

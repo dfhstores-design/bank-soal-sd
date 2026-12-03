@@ -2,7 +2,7 @@
 
 - **Buku:** Bahasa Indonesia Kelas 4, Bab 3 (foto daftar isi Andri, 26 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 40 soal isian (2 konversi + 38 baru) — A:10, B:10, C:10, D:10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–2 adalah konversi dari modul PG (2 Des 2026); Soal 3–40 adalah soal baru gelombang 3 (2 Des 2026).
 
 ## Sub-bab A: Mengenali Puisi Anak

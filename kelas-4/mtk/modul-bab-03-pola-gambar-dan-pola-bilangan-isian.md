@@ -2,7 +2,7 @@
 
 - **Buku:** Matematika Erlangga Kelas 4 (Erlangga Sprint), Bab 3
 - **Isi:** 20 soal isian — A:10, B:10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 
 ## Sub-bab A: Pola Bilangan
 

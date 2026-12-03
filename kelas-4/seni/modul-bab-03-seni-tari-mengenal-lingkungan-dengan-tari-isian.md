@@ -2,7 +2,7 @@
 
 - **Buku:** Seni Kelas 4, Bab 3 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 30 soal isian (0 konversi + 30 baru) — A:10, B:10, C:10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–30 adalah soal baru gelombang 5 (2 Des 2026).
 
 ---

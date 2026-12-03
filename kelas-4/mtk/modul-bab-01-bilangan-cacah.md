@@ -3,7 +3,7 @@
 - **Buku:** Matematika Erlangga Kelas 4 (Erlangga Sprint), Bab 1
 - **Isi:** 55 soal (45 soal + 10 soal tambahan variasi), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
 - **Soal tambahan variasi (25 Nov 2026):** 10 soal (Sub-bab A: 3, B: 3, D: 2, I: 2) — soal lama tidak diubah.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua 45 soal dibaca dan hitungannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Satu catatan cakupan (Sub-bab G):** Buku Panduan Guru resmi (Hobri dkk, 2022) menyebut Topik G "Perkalian Bilangan Cacah sampai 100", sedangkan daftar isi Erlangga Sprint menulis "sampai 1.000". Soal-soal di modul ini mengikuti Erlangga Sprint (hasil sampai 1.000). Guru wajib mengonfirmasi cakupan ini saat tinjauan.
 - **File sumber per sub-bab:** `~/workspace/naranusa/kurasi-erlangga/mtk/bab-01/sub-A.md` s.d. `sub-I.md`
