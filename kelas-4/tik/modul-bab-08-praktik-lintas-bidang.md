@@ -2,7 +2,7 @@
 
 - **Buku:** Informatika Erlangga Kelas 4, Bab 8
 - **Isi:** 16 soal (10 soal + 6 soal tambahan variasi kuat ronde 2), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua 10 soal dibaca dan dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Satu catatan (Sub-bab B):** alat musik yang dipakai di soal adalah contoh umum yang dikenal anak Kelas 4 (gitar, drum, piano, seruling, biola, tamborin) — guru harap mengonfirmasi saat tinjauan apakah daftar ini sama dengan yang dipakai di buku.
 - **File sumber per sub-bab:** `~/workspace/naranusa/kurasi-erlangga/tik/bab-08/sub-A.md` s.d. `sub-B.md`

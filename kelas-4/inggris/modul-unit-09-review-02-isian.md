@@ -2,7 +2,7 @@
 
 - **Buku:** Bahasa Inggris Kelas 4, Bab 9 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 20 soal isian (1 konversi + 19 baru) — Sub-bab ## Sub-bab Unit 9: He's Good at Surfing: 10, Sub-bab ## Sub-bab Review 2 (Units 5–8): 10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–1 adalah konversi PG→isian (D-042/D-043); Soal 2–20 adalah soal baru gelombang 2 (2 Des 2026).
 
 ## Sub-bab Unit 9: He's Good at Surfing

@@ -2,7 +2,7 @@
 
 - **Buku:** PAI Kelas 4, Bab 8 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 30 soal (6 sub-bab × 5 soal), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua soal dibaca dan jawabannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Aturan variasi kuat (Andri, 25 Nov 2026):** sub-bab A, B, C, E masing-masing 4/5 variasi kuat; sub-bab D dan F 5/5 variasi kuat. Catatan: tidak ada teks ayat/hadis yang dikutip dalam soal-soal ini.
 - **File sumber per sub-bab:** `pai/bab-08/sub-A.md`, `pai/bab-08/sub-B.md`, `pai/bab-08/sub-C.md`, `pai/bab-08/sub-D.md`, `pai/bab-08/sub-E.md`, `pai/bab-08/sub-F.md`

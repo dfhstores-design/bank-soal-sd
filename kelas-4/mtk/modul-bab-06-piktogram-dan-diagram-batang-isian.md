@@ -4,7 +4,7 @@
 
 **Isi:** Soal isian Bab 6: Piktogram dan Diagram Batang (Sub-bab A, B, C)
 
-**Status:** DRAF
+**Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 
 ---
 

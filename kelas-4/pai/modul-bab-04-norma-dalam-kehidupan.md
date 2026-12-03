@@ -2,7 +2,7 @@
 
 - **Buku:** PAI Kelas 4, Bab 4 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 20 soal (Sub-bab A: 5, B: 10, C: 5), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** Soal 1–15 tetap DRAF kurasi — wajib tinjauan guru (D-014); Soal 16–20 berstatus lolos setelah tinjauan D-035.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); Soal 1–15 masih berstatus draf — tinjauan guru (D-014) masih menunggu; Soal 16–20 berstatus lolos setelah tinjauan D-035.
 - **Verifikasi mission control (25 Nov 2026, Soal 1–15):** semua soal dibaca dan jawabannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Aturan variasi kuat (Andri, 25 Nov 2026, Soal 1–15):** ketiga sub-bab masing-masing 4/5 variasi kuat. Catatan: tidak ada teks ayat/hadis yang dikutip dalam soal-soal ini.
 - **File sumber per sub-bab:** `pai/bab-04/sub-A.md`, `pai/bab-04/sub-B.md`, `pai/bab-04/sub-C.md`

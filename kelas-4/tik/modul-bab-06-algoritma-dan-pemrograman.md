@@ -3,7 +3,7 @@
 - **Buku:** Informatika Erlangga Kelas 4, Bab 6
 - **Isi:** 13 soal (10 soal + 3 soal tambahan variasi), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
 - **Soal tambahan variasi (25 Nov 2026):** 3 soal (Sub-bab B) — soal lama tidak diubah.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua 10 soal dibaca dan dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **File sumber per sub-bab:** `~/workspace/naranusa/kurasi-erlangga/tik/bab-06/sub-A.md` s.d. `sub-B.md`
 

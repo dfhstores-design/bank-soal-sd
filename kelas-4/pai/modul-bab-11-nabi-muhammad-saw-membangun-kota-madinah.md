@@ -2,7 +2,7 @@
 
 - **Buku:** PAI Kelas 4, Bab 11 (mengacu pada foto daftar isi yang dikirim Andri, 24 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 15 soal (3 sub-bab × 5 soal), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua soal dibaca dan jawabannya dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Aturan variasi kuat (Andri, 25 Nov 2026):** ketiga sub-bab masing-masing 4/5 variasi kuat. Catatan: penomoran bab mengikuti foto daftar isi Andri (Bab 11); dalam buku resmi Kemendikbud bab ini bernomor Bab 10. Sub-bab B mengutip satu terjemahan hadis yang tercantum dalam buku resmi (HR. Bukhari dan Muslim, terverifikasi); teks Arab tidak dikutip.
 - **File sumber per sub-bab:** `pai/bab-11/sub-A.md`, `pai/bab-11/sub-B.md`, `pai/bab-11/sub-C.md`

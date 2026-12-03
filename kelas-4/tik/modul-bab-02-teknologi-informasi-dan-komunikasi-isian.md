@@ -2,7 +2,7 @@
 
 - **Buku:** Informatika Erlangga Kelas 4, Bab 2
 - **Isi:** 50 soal isian (1 konversi + 49 baru) — A:10, B:10, C:10, Soal Tambahan — Variasi (Aturan Baru 25 Nov 2026):10, Soal Tambahan — Variasi Kuat (Ronde 2, 25 Nov 2026):10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–1 adalah konversi dari modul PG (2 Des 2026); Soal 2–50 adalah soal baru gelombang 6 (2 Des 2026).
 
 ## Sub-bab A: Pengelolaan File dan Folder

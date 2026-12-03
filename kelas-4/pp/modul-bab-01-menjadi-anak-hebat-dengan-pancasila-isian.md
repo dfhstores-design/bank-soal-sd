@@ -2,7 +2,7 @@
 
 - **Buku:** Pendidikan Pancasila Kelas 4, Bab 1 (foto daftar isi Andri, 26 Nov 2026 — penerbit bukan aturan baku)
 - **Isi:** 20 soal isian (1 konversi + 19 baru) — A:10, B:10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–1 adalah konversi dari modul PG (2 Des 2026); Soal 2–20 adalah soal baru gelombang 9 (2 Des 2026).
 
 ## Sub-bab A: Makna dan Penerapan Sila-Sila Pancasila

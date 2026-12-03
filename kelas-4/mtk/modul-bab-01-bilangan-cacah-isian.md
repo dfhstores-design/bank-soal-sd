@@ -2,7 +2,7 @@
 
 - **Buku:** Matematika Erlangga Kelas 4 (Erlangga Sprint), Bab 1
 - **Isi:** 100 soal isian (20 pilot tahap 4 + 16 konversi + 64 baru) — E:3, F:3, G:3, H:10, C:2, D:2, B:2, I:10, A:10, B:8, C:8, D:8, E:7, F:7, G:7, Soal Tambahan — Variasi (Aturan Baru 25 Nov 2026):10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); Soal 1–20 (pilot) berstatus lolos; Soal 21–100 masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–20 adalah pilot tahap 4; Soal 21–36 adalah konversi PG→isian (D-042/D-043); Soal 37–100 adalah soal baru gelombang 1 (2 Des 2026).
 
 ---
