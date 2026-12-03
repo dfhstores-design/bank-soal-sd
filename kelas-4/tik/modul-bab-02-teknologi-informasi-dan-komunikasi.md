@@ -2,7 +2,7 @@
 
 - **Buku:** Informatika Erlangga Kelas 4, Bab 2
 - **Isi:** 25 soal (21 soal + 4 soal tambahan variasi kuat ronde 2), masing-masing 4 pilihan (A–D), 1 jawaban benar, pembahasan, dan rujukan.
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) sebelum masuk bank soal. Belum diimpor ke mana pun.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal PG modul ini berstatus lolos tinjauan guru.
 - **Verifikasi mission control (25 Nov 2026):** semua 15 soal dibaca dan dicek satu-satu — semuanya benar. Tidak ada soal yang ditandai PERLU TINJAUAN.
 - **Soal tambahan variasi (25 Nov 2026):** 6 soal (Sub-bab A: 1, B: 3, C: 2) — 5 di antaranya variasi kuat (Soal 18 tidak lolos standar ketat); soal lama tidak diubah.
 - **Soal tambahan variasi kuat ronde 2 (25 Nov 2026):** 4 soal (Sub-bab A: 2, B: 1, C: 1) — soal lama tidak diubah.

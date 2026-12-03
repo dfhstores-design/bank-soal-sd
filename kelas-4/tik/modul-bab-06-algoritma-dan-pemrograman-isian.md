@@ -2,7 +2,7 @@
 
 - **Buku:** Informatika Erlangga Kelas 4, Bab 6
 - **Isi:** 30 soal isian (4 konversi + 26 baru) — A:10, B:10, Soal Tambahan — Variasi (Aturan Baru 25 Nov 2026):10
-- **Status:** DRAF kurasi — wajib tinjauan guru (D-014) + persetujuan Andri sebelum masuk bank soal.
+- **Status:** Sudah masuk bank soal (JSON + Sheet NaraNusa); soal isian modul ini masih berstatus draf — tinjauan guru (D-014) masih menunggu.
 - **Catatan:** Soal 1–4 adalah konversi dari modul PG (2 Des 2026); Soal 5–30 adalah soal baru gelombang 6 (2 Des 2026).
 
 ## Sub-bab A: Penulisan Algoritma
